@@ -1,0 +1,3 @@
+# gno toolchain caches / local dev artifacts
+.gno/
+*.out
