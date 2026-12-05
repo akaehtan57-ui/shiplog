@@ -1,3 +1,6 @@
 # gno toolchain caches / local dev artifacts
 .gno/
 *.out
+
+# deploy key material — never commit
+.deploy/

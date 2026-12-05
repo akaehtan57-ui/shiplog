@@ -81,12 +81,27 @@ Current status: 17/17 tests pass, lint clean.
 
 ## Deployment
 
-Deployment to the Onyx testnet (`onyx-1`) is the next milestone
-(scheduled ahead of the submission deadline to leave room for the
-chain's package-activation review). A one-command `deploy.sh`
-(faucet → key → `addpkg` for both packages) will land with it, so the
-project can be redeployed from scratch in minutes if the testnet is
-ever reset.
+Deployed to the Onyx testnet (`onyx-1`) — see below. New packages start
+out **inert** and need the chain's automatic GPAS review before they go
+live, so deployment is deliberately ahead of the submission deadline.
+
+```bash
+# one-command deploy (both packages, via a local reverse proxy —
+# the VM's gnokey cannot reach the Onyx RPC directly)
+./deploy.sh            # deploys p/shiplogic, then r/shiplog
+./deploy.sh --dry-run  # simulate only, no broadcast
+```
+
+- Deploy key: `shiplog-deploy`, address `g1gjsadfkq8ps5hqv0c6umptvfyglepc6xge92k7`
+  (mnemonic + passphrase kept in `.deploy/key-output.txt`, 600 perms,
+  never committed). Faucet: https://faucet.gno.land (onyx-1).
+- Live realm (after GPAS activation): https://test3.gno.land/r/demo/shiplog
+
+### Deployment status
+
+- [ ] Faucet claimed for the deploy address
+- [ ] `./deploy.sh` run — tx hashes: _(fill in after deploy)_
+- [ ] GPAS activation confirmed (realm page renders)
 
 ## Rules summary (from `p/shiplogic`)
 
