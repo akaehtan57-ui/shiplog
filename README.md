@@ -57,8 +57,8 @@ realm only adds state, caller checks and markdown rendering. User text
 
 Package paths (testnet demo namespace for now):
 
-- `gno.land/p/demo/shiplogic`
-- `gno.land/r/demo/shiplog`
+- `gno.land/p/g1gjsadfkq8ps5hqv0c6umptvfyglepc6xge92k7/shiplogic`
+- `gno.land/r/g1gjsadfkq8ps5hqv0c6umptvfyglepc6xge92k7/shiplog`
 
 ## Local development
 
@@ -95,7 +95,7 @@ live, so deployment is deliberately ahead of the submission deadline.
 - Deploy key: `shiplog-deploy`, address `g1gjsadfkq8ps5hqv0c6umptvfyglepc6xge92k7`
   (mnemonic + passphrase kept in `.deploy/key-output.txt`, 600 perms,
   never committed). Faucet: https://faucet.gno.land (onyx-1).
-- Live realm (after GPAS activation): https://test3.gno.land/r/demo/shiplog
+- Live realm (after GPAS activation): https://test3.gno.land/r/g1gjsadfkq8ps5hqv0c6umptvfyglepc6xge92k7/shiplog
 
 ### Deployment status
 

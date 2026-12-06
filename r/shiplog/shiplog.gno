@@ -3,7 +3,7 @@
 // progress note, keep your streak alive, earn points, and climb the
 // shipping leaderboard. Other builders can give your project kudos.
 //
-// All day/streak/points rules live in gno.land/p/demo/shiplogic;
+// All day/streak/points rules live in gno.land/p/g1gjsadfkq8ps5hqv0c6umptvfyglepc6xge92k7/shiplogic;
 // this realm only owns state, permissions and rendering.
 package shiplog
 
@@ -12,7 +12,7 @@ import (
 	"strings"
 	"time"
 
-	"gno.land/p/demo/shiplogic"
+	"gno.land/p/g1gjsadfkq8ps5hqv0c6umptvfyglepc6xge92k7/shiplogic"
 )
 
 // Limits (counted in runes, not bytes).

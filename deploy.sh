@@ -40,8 +40,8 @@ start_proxy
 REMOTE="http://127.0.0.1:26657"
 CHAINID="onyx-1"
 KEY="shiplog-deploy"
-GAS_FEE="1000000ugnot"
-GAS_WANTED="5000000"
+GAS_FEE="10000000ugnot"
+GAS_WANTED="50000000"
 
 DRY_RUN=""
 if [[ "${1:-}" == "--dry-run" ]]; then
@@ -57,7 +57,7 @@ fi
 
 echo "==> 部署 p/shiplogic ..."
 printf '%s\n' "$PASS" | gnokey maketx addpkg "$KEY" \
-  --pkgpath "gno.land/p/demo/shiplogic" \
+  --pkgpath "gno.land/p/g1gjsadfkq8ps5hqv0c6umptvfyglepc6xge92k7/shiplogic" \
   --pkgdir "./p/shiplogic" \
   --remote "$REMOTE" --chainid "$CHAINID" \
   --gas-fee "$GAS_FEE" --gas-wanted "$GAS_WANTED" \
@@ -65,11 +65,11 @@ printf '%s\n' "$PASS" | gnokey maketx addpkg "$KEY" \
 
 echo "==> 部署 r/shiplog ..."
 printf '%s\n' "$PASS" | gnokey maketx addpkg "$KEY" \
-  --pkgpath "gno.land/r/demo/shiplog" \
+  --pkgpath "gno.land/r/g1gjsadfkq8ps5hqv0c6umptvfyglepc6xge92k7/shiplog" \
   --pkgdir "./r/shiplog" \
   --remote "$REMOTE" --chainid "$CHAINID" \
   --gas-fee "$GAS_FEE" --gas-wanted "$GAS_WANTED" \
   --insecure-password-stdin $DRY_RUN
 
 echo "==> 部署完成。上链后新包初始为 inert，需等 GPAS 自动审批激活。"
-echo "    查看：https://test3.gno.land/r/demo/shiplog （Onyx 测试网浏览器）"
+echo "    查看：https://test3.gno.land/r/g1gjsadfkq8ps5hqv0c6umptvfyglepc6xge92k7/shiplog （Onyx 测试网浏览器）"

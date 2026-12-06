@@ -5,11 +5,11 @@ import (
 	"strings"
 	"time"
 
-	"gno.land/p/demo/shiplogic"
+	"gno.land/p/g1gjsadfkq8ps5hqv0c6umptvfyglepc6xge92k7/shiplogic"
 )
 
 // basePath is the realm's path on gno.land, used for links.
-const basePath = "/r/demo/shiplog"
+const basePath = "/r/g1gjsadfkq8ps5hqv0c6umptvfyglepc6xge92k7/shiplog"
 
 // sanitizeInline neutralizes user-supplied text (project names,
 // check-in notes, URLs) before it is written into markdown output:
