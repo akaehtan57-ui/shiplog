@@ -99,9 +99,10 @@ live, so deployment is deliberately ahead of the submission deadline.
 
 ### Deployment status
 
-- [ ] Faucet claimed for the deploy address
-- [ ] `./deploy.sh` run — tx hashes: _(fill in after deploy)_
-- [ ] GPAS activation confirmed (realm page renders)
+- [x] Faucet claimed for the deploy address (100 GNOT, 2026-12-06)
+- [x] `./deploy.sh` run — p/shiplogic tx `6lw22lwpMxzMC2dMScWJc1hP7O7zlwOVYdVoZXHfRdQ=`, r/shiplog tx `FWOAu67QzbzZdK+8FLitgg5p+jvYgkLxm3fdN4nc5VU=` (heights 1657326/1657327, 2026-12-06)
+- [x] GPAS activation confirmed (realm page renders, 2026-12-06)
+- [x] Live smoke test passed 2026-12-06: RegisterProject "ShipLog" (tx `m4BVFz/Pad1cSgNmFf8+KcT+9QSU9gKzscu3/o9NWKs=`) + first CheckIn (tx `F61Wrdpg/fdO65jR8g9p6lzXAOnWEMQOIHfQXB+JAnA=`); project page shows streak 1, 10 points
 
 ## Rules summary (from `p/shiplogic`)
 
