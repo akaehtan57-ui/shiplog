@@ -72,4 +72,4 @@ printf '%s\n' "$PASS" | gnokey maketx addpkg "$KEY" \
   --insecure-password-stdin $DRY_RUN
 
 echo "==> 部署完成。上链后新包初始为 inert，需等 GPAS 自动审批激活。"
-echo "    查看：https://test3.gno.land/r/g1gjsadfkq8ps5hqv0c6umptvfyglepc6xge92k7/shiplog （Onyx 测试网浏览器）"
+echo "    查看：https://onyx.testnets.gno.land/r/g1gjsadfkq8ps5hqv0c6umptvfyglepc6xge92k7/shiplog （Onyx 测试网浏览器）"
